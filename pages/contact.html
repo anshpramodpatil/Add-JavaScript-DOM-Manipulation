@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Personal Profile </title>
+        <link rel="stylesheet" href="../css/style.css">
+    </head>
+    <body>
+        <header>
+            <h1 id="title">Ansh Pramod Patil</h1>
+            <p id="subtitle">B.Sc IT Student</p>
+        </header>
+        <div style="text-align:center; margin:10px;">
+            <button id="changeBtn">Change Info</button>
+            <button id="toggleBtn">Toggle Highlight</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About Me</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="interest.html">Interests</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+        <main>
+            <section id="contact">
+                <h2>Contact Details</h2>
+                <article>
+                    <img src="../images/profile pic.png" alt="Profile Photo">
+                    <p>Email: anshpramodpatil@gmail.com<br><br>
+                        GitHub: <a href="https://github.com/anshpramodpatil" target="_blank">https://github.com/anshpramodpatil</a><br><br>
+                        LinkedIn: <a href="https://www.linkedin.com/in/ansh-patil-4a850839b/" target="_blank">https://www.linkedin.com/in/ansh-patil-4a850839b/</a>
+                    </p>
+                </article>
+                <form>
+                    <fieldset>
+                        <label for="name">Name:</label>
+                        <input type="text" id="name" placeholder="Enter your Name" minlength="3" maxlength="30" required><br><br>
+                    
+                        <label for="e_mail">Email:</label>
+                        <input type="email" id="e_mail" placeholder="Enter your Email ID" required><br><br>
+                    
+                        <label for="phone">Phone No.</label>
+                        <input type="tel" id="phone" placeholder="Enter yout phone number" pattern="[0-9]{10}" title="Please enter exactly 10 digits numbers" required><br><br>
+                    </fieldset>
+
+                    <fieldset>
+                        <label for="msg">Message</label>
+                        <textarea id="msg" placeholder="Your Message" required maxlength="200"></textarea><br><br>
+                    </fieldset>
+                    <button type="submit">Send Message</button>
+                </form>
+            </section>
+        </main> 
+        <footer>
+            <p>&copy; 2026 Ansh Patil. All Rights Reserved.</p>
+        </footer>
+        <!--Javascript File Link-->
+        <script src="javascript\script.js"></script>   
+    </body>
+</html>

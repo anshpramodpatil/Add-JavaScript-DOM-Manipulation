@@ -1,0 +1,179 @@
+
+body {
+    font-family: Arial, Helvetica,sans-serif; 
+    background-color: #f4f6f8;
+    color: #333;
+    margin: 0;     
+    padding: 0;     
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 5px;     
+    text-align: center;     
+}
+
+div {
+    text-align: center;
+    margin: 10px;
+}
+
+nav {
+    background-color: #334155;
+    padding: 10px;
+}
+
+nav ul {
+  display: flex;               
+  justify-content: center;
+  gap: 20px;
+  list-style: none;
+  padding: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;     
+    font-weight: bold;     
+}
+
+nav a.active {
+  color: #7d95b3;               
+  border-bottom: 2px solid #7d95b3;
+}
+
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: #d4d4d4;
+    margin: 20px 10px;     
+    padding: 20px;           
+    border: 2px solid #b4b4b4;     
+    border-radius: 35px;     
+}
+
+h2 {
+    font-size: 30px;
+    border-bottom: 2px solid #0a0a0a;     
+    padding-bottom: 1px;     
+}
+
+img {
+    width: 150px;     
+    padding: 0px;
+    margin-bottom: 1px;      
+    border-radius: 10px;
+    border: 2px solid #0a0a0a;
+}
+
+a {
+    text-decoration: none;
+    color: #4a4a4a;
+}
+
+article {
+    display:flex;              
+    gap: 15px;                  
+    align-items: center;        
+    flex-wrap: wrap;            
+}
+
+.skill-list {
+    display:flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 0;
+}
+
+.skill-list li {
+    background-color: #989898;
+    border: 2px solid #292929;
+    padding: 10px 20px;
+    border-radius: 15px;
+}
+
+#interests ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+#interests li {
+    background-color: #989898;
+    border: 2px solid #292929;
+    padding: 12px;
+    border-radius: 15px;
+    flex: 1 1 250px;
+}
+
+form {
+    background-color: #f0f0f0;
+    padding: 20px;
+    border: 2px solid #b4b4b4;
+    border-radius: 30px;
+    max-width: 500px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+form label {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+form input, form textarea {
+    padding: 4px;
+    border: 2px solid #292929;
+    border-radius: 10px;
+    font-size: 16px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+form textarea {
+    border-radius: 15px;
+}
+
+form button {
+    padding: 12px;
+    background-color: #334155;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+form button:hover {
+    background-color: #44596e;
+}
+
+.highlight {
+    background-color: yellow !important;
+    color: black !important;
+}
+
+
+footer {
+    display: flex;              
+    flex-direction: column;     
+    align-items: center;        
+    justify-content: center;    
+    
+    background-color: #dfdfdf;
+    color: rgb(73, 73, 73);
+    border: 2px solid #b4b4b4;
+    margin: 35px;
+    padding: 20px;
+    border-radius: 35px;
+    font-size: 12px;
+}
